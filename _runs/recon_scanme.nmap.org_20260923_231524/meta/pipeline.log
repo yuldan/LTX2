@@ -1,0 +1,61 @@
+[23:15:24] httpx resolved -> httpx-toolkit
+[23:15:24] amass resolved -> /usr/lib/amass/amass
+[23:15:24] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260923_231524  full=1 brute=1 threads=40
+[23:15:24] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[23:16:04] subfinder: 1 subs
+
+        .+++:.            :                             .+++.
+      +W@@@@@@8        &+W@#               o8W8:      +W@@@@@@#.   oW@@@W#+
+     &@#+   .o@##.    .@@@o@W.o@@o       :@@#&W8o    .@#:  .:oW+  .@#+++&#&
+    +@&        &@&     #@8 +@W@&8@+     :@W.   +@8   +@:          .@8
+    8@          @@     8@o  8@8  WW    .@W      W@+  .@W.          o@#:
+    WW          &@o    &@:  o@+  o@+   #@.      8@o   +W@#+.        +W@8:
+    #@          :@W    &@+  &@+   @8  :@o       o@o     oW@@W+        oW@8
+    o@+          @@&   &@+  &@+   #@  &@.      .W@W       .+#@&         o@W.
+     WW         +@W@8. &@+  :&    o@+ #@      :@W&@&         &@:  ..     :@o
+     :@W:      o@# +Wo &@+        :W: +@W&o++o@W. &@&  8@#o+&@W.  #@:    o@+
+      :W@@WWWW@@8       +              :&W@@@@&    &W  .o#@@W&.   :W@WWW@@&
+        +o&&&&+.                                                    +oooo.
+
+                                                                      v5.1.1
+                                           OWASP Amass Project - @owaspamass
+                         In-depth Attack Surface Mapping and Asset Discovery
+
+
+Usage: amass enum [options] -d DOMAIN
+
+Use the -h or --help flag to see the flags and default values
+
+The Amass Discord server can be found here: https://discord.gg/ANTyEDUXt5
+
+flag provided but not defined: -o
+ERROR: HTTP Error 502: Bad Gateway
+[23:16:06] P1 total unique: 2
+[23:16:06] === P2 resolve + http probe ===
+scanme.nmap.org [[35mA[0m] [[32m45.33.32.156[0m] 
+[23:16:07] dnsx resolved: 1
+http://scanme.nmap.org [[32m200[0m] [[36mGo ahead and ScanMe![0m] [[35mApache HTTP Server:2.4.7,Ubuntu[0m]
+[23:16:11] httpx alive: 1
+
+                 ?              ,.   (   .      )        .      "
+         __        ??          ("     )  )'     ,'        )  . (`     '`
+    (___()'`;   ???          .; )  ' (( (" )    ;(,     ((  (  ;)  "  )")
+    /,___ /`                 _"., ,._'_.,)_(..,( . )_  _' )_') (. _..( ' )
+    \\   \\                 |____|____|____|____|____|____|____|____|____|
+
+                                ~ WAFW00F : v2.4.2 ~
+                    ~ Sniffing Web Application Firewalls since 2009 ~
+
+[*] Checking http://scanme.nmap.org
+[+] Generic Detection results:
+[-] No WAF detected by the generic detection
+[~] Number of requests: 7
+[23:16:21] === P3 port scan (ACTIVE) ===
+45.33.32.156:1723
+45.33.32.156:21
+45.33.32.156:554
+45.33.32.156:80
+45.33.32.156:22
+45.33.32.156:31337
+[23:16:28] naabu open: 6

@@ -1,0 +1,4 @@
+    omp -r /home/jelangkung/Coralbricks/omp_session_01a0963d_reconstructed.jsonl \                               
+         --cwd /home/jelangkung/Coralbricks \                                                                    
+         --model qwen-prod/Qwen-Pro   
+  mcode --session mvs_80341a5208ab4abfa5b4741699cd9a66

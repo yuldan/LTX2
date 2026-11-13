@@ -1,0 +1,2 @@
+[CVE-2023-48795] [javascript] [medium] scanme.nmap.org:22 ["Vulnerable to Terrapin"]
+[ssh-weak-algo-supported] [javascript] [medium] scanme.nmap.org:22

@@ -1,0 +1,7 @@
+target: scanme.nmap.org
+run:    20260923_233052
+subs:   1
+alive:  1
+ports:  7
+crawl:  5
+nuclei: 0

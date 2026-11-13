@@ -1,0 +1,19 @@
+# Nmap 7.99 scan initiated Fri Oct  2 20:53:31 2026 as: /usr/lib/nmap/nmap --privileged -sU -sV --top-ports 50 -T4 -iL /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_204442/ports/ips.txt -oN /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_204442/ports/nmap_udp.txt
+Warning: 45.33.32.156 giving up on port because retransmission cap hit (6).
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.35s latency).
+Not shown: 40 closed udp ports (port-unreach)
+PORT     STATE         SERVICE  VERSION
+53/udp   open          domain   Unbound (generic dns response: REFUSED)
+67/udp   open|filtered dhcps
+68/udp   open|filtered dhcpc
+80/udp   open|filtered http
+123/udp  open          ntp      NTP v4 (secondary server)
+518/udp  open|filtered ntalk
+999/udp  open|filtered applix
+1433/udp open|filtered ms-sql-s
+5060/udp open|filtered sip
+5353/udp open|filtered zeroconf
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Oct  2 20:55:49 2026 -- 1 IP address (1 host up) scanned in 138.13 seconds

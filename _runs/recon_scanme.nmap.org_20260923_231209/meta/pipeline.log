@@ -1,0 +1,24 @@
+[23:12:09] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260923_231209  full=1 brute=1 threads=40
+[23:12:09] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[23:12:53] subfinder: 1 subs
+sudo: suatu terminal diperlukan untuk membaca kata sandi; gunakan opsi -S untuk membaca dari masukan standar atau konfigurasikan suatu pembantu askpass
+sudo: kata sandi diperlukan
+[23:12:55] crtsh-scout done
+[23:12:55] P1 total unique: 2
+[23:12:55] === P2 resolve + http probe ===
+scanme.nmap.org [[35mA[0m] [[32m45.33.32.156[0m] 
+[23:12:56] dnsx resolved: 1
+Usage: httpx [OPTIONS] URL
+
+Error: No such option: -l
+[23:12:57] httpx alive: 0
+[23:12:57] === P3 port scan (ACTIVE) ===
+45.33.32.156:554
+45.33.32.156:1723
+45.33.32.156:21
+45.33.32.156:9929
+45.33.32.156:22
+45.33.32.156:31337
+[23:13:05] naabu open: 6
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-09-23 23:13 +0700

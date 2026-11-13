@@ -1,0 +1,17 @@
+[22:01:12] httpx resolved -> httpx-toolkit
+[22:01:12] amass resolved -> /usr/lib/amass/amass
+[22:01:12] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_220112  full=0 brute=0 stealth=1 threads=40
+[22:01:12] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[22:01:44] subfinder: 1 subs
+ERROR: HTTP Error 502: Bad Gateway
+[22:01:46] certspotter: 0
+[22:01:46] skip massdns (missing or no wordlist)
+[22:01:46] P1 total unique: 2
+[22:01:46] === P1.5 historical URL discovery ===
+time="2026-09-30T22:01:46+07:00" level=warning msg="error reading config: Config file /home/jelangkung/.gau.toml not found, using default config"
+[22:03:10] gau wayback urls: 253
+[22:03:10] === P1.5b subdomain permutation (dnsgen) ===
+[22:03:10] dnsgen permutations: 4001
+[22:03:11] permutations resolved: 0
+[22:03:11] === P1.7 reverse IP + ASN ===

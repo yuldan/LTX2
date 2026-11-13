@@ -1,0 +1,98 @@
+target:    scanme.nmap.org
+run:       20261002_204442
+
+── Passive Discovery ──
+subs:      2
+sources:   22 passive sources run
+wayback:   119
+api surface: 0 endpoints
+paramspider: 12 param URLs
+vhosts:    0 found
+favicon:   0 hashed
+perm subs: 4001
+reverseIP: 11
+
+── Active Discovery ──
+resolved:  1
+alive:     1
+ports:     6
+crawl:     6
+hakrawler: 86
+js mine:   1 files
+
+── SSL/TLS ──
+testssl:   0
+0
+sslyze:    0
+0
+sslscan:   0
+0
+
+── Cloud ──
+cloud_enum: 0
+0 hits
+s3scanner:  0
+
+── OSINT ──
+sherlock:  0
+0
+socialscan: 9
+
+── Tool Outputs ──
+whatweb:   yes
+wafw00f:   no
+arjun:     no
+ffuf:      1 results
+ferox:     1 results
+nuclei:    7
+dalfox:    1
+nmap:      yes
+nmap UDP:  yes
+scrapling: yes
+secrets:   0 regex + 0 gitleaks
+robots:    0 disallow paths
+
+── Intel Correlation (blitzstrike) ──
+port-intel: 9 ports correlated
+tech-intel: 1 techs matched, 0 path hits
+waf-detect: 0
+0 WAF detected
+cve-intel:  195 distinct CVEs correlated
+fuzzlist:  108 param names
+
+── Exploit (P9 auto-chain) ──
+jwt tokens: 0 (decode+tamper+crack)
+nosqli:    0
+0 hits
+deser:     0
+0 hits
+upload:    0 hits
+param URLs: 8
+sqlmap:    0
+0 vulns
+sqli-probe: 0
+0 hits
+lfi-scan:  0
+0 hits
+ssti:      0
+0 hits
+ssrf:      0
+0 hits
+auth-bound: 5 classified
+jwt:       0 tokens
+hydra:     0 attempts
+open-redir: 2 hits
+xxe:       0
+0 hits
+host-header: 0
+0 hits
+hpp:       33 tested
+proto-poll: 0
+0 hits
+websocket: 1 hits
+csp:       5 issues
+clickjack: 1 vulns
+cors:      0
+0 issues
+rate-limit: 1 findings
+manual targets: 11 lines

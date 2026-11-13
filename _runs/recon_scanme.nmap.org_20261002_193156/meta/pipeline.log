@@ -1,0 +1,354 @@
+[19:31:56] httpx resolved -> httpx-toolkit
+[19:31:56] amass resolved -> /usr/lib/amass/amass
+[19:31:56] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_193156  full=0 brute=0 stealth=0 threads=40
+[19:31:56] === P1 passive subdomain enum ===
+[19:32:17] subfinder: 0 subs
+ERROR: HTTP Error 502: Bad Gateway
+[19:32:32] certspotter: 0
+[19:32:33] jldc/anubis: 0 subs
+[19:32:34] otx: 0 subs
+[19:32:35] urlscan: 0 subs
+[19:32:36] rapiddns: 0 subs
+[19:32:37] hackertarget hosts: 1 subs
+[19:33:07] webarchive cdx: 0 subs
+[19:33:08] digitorus: 0 subs
+[19:33:23] threatminer: 0 subs
+[19:33:23] skip massdns (missing or no wordlist)
+[19:33:27] DNS records: 2 entries, 0 NS servers
+[19:33:27] skip NSEC walk (missing dnsrecon or NS)
+[19:33:27] P1 total unique: 1
+[19:33:27] === P1.5 historical URL discovery ===
+time="2026-10-02T19:33:27+07:00" level=warning msg="error reading config: Config file /home/jelangkung/.gau.toml not found, using default config"
+[19:34:23] gau wayback urls: 119
+[19:34:23] wayback-subs: +0 new subs (total now 1)
+[19:34:23] === P1.5b subdomain permutation (dnsgen) ===
+[19:34:23] dnsgen permutations: 1473
+[19:34:31] permutations resolved: 1
+[19:34:31] === P1.7 reverse IP + ASN ===
+[19:34:36] RIPEstat: 44 whois entries (free, no key)
+[19:34:37] skip RADB (no ASN resolved)
+[19:34:37] reverse IP: 11 results
+[19:34:37] ASN: error getting result
+[19:34:37] === P2 resolve + http probe ===
+scanme.nmap.org [[35mA[0m] [[32m45.33.32.156[0m] 
+[19:34:38] dnsx resolved: 1
+http://scanme.nmap.org [[32m200[0m] [[36mGo ahead and ScanMe![0m] [[35mApache HTTP Server:2.4.7,Ubuntu[0m]
+[19:34:40] httpx alive: 1
+[19:34:45] whatweb done
+[19:34:45] favicon hash: 0 (no favicon or mmh3 missing)
+
+                 ?              ,.   (   .      )        .      "
+         __        ??          ("     )  )'     ,'        )  . (`     '`
+    (___()'`;   ???          .; )  ' (( (" )    ;(,     ((  (  ;)  "  )")
+    /,___ /`                 _"., ,._'_.,)_(..,( . )_  _' )_') (. _..( ' )
+    \\   \\                 |____|____|____|____|____|____|____|____|____|
+
+                                ~ WAFW00F : v2.4.2 ~
+                    ~ Sniffing Web Application Firewalls since 2009 ~
+
+[*] Checking http://scanme.nmap.org
+[+] Generic Detection results:
+[-] No WAF detected by the generic detection
+[~] Number of requests: 7
+[19:34:49] wafw00f done
+[19:34:49] === P2.5 parameter discovery + OSINT ===
+[92m    _
+   /_| _ '
+  (  |/ /(//) v2.2.7
+      _/      [0m
+
+[1;97m[*][0m Scanning 0/1: http://scanme.nmap.org
+[1;97m[*][0m Probing the target for stability
+[1;32m[+][0m Extracted 1 parameter from response for testing: q
+[1;93m[!][0m Processing chunks: 1/103   [1;93m[!][0m Processing chunks: 2/103   [1;93m[!][0m Processing chunks: 3/103   [1;93m[!][0m Processing chunks: 4/103   [1;93m[!][0m Processing chunks: 5/103   [1;93m[!][0m Processing chunks: 6/103   [1;93m[!][0m Processing chunks: 7/103   [1;93m[!][0m Processing chunks: 8/103   [1;93m[!][0m Processing chunks: 9/103   [1;93m[!][0m Processing chunks: 10/103   [1;93m[!][0m Processing chunks: 11/103   [1;93m[!][0m Processing chunks: 12/103   [1;93m[!][0m Processing chunks: 13/103   [1;93m[!][0m Processing chunks: 14/103   [1;93m[!][0m Processing chunks: 15/103   [1;93m[!][0m Processing chunks: 16/103   [1;93m[!][0m Processing chunks: 17/103   [1;93m[!][0m Processing chunks: 18/103   [1;93m[!][0m Processing chunks: 19/103   [1;93m[!][0m Processing chunks: 20/103   [1;93m[!][0m Processing chunks: 21/103   [1;93m[!][0m Processing chunks: 22/103   [1;93m[!][0m Processing chunks: 23/103   [1;93m[!][0m Processing chunks: 24/103   [1;93m[!][0m Processing chunks: 25/103   [1;93m[!][0m Processing chunks: 26/103   [1;93m[!][0m Processing chunks: 27/103   [1;93m[!][0m Processing chunks: 28/103   [1;93m[!][0m Processing chunks: 29/103   [1;93m[!][0m Processing chunks: 30/103   [1;93m[!][0m Processing chunks: 31/103   [1;93m[!][0m Processing chunks: 32/103   [1;93m[!][0m Processing chunks: 33/103   [1;93m[!][0m Processing chunks: 34/103   [1;93m[!][0m Processing chunks: 35/103   [1;93m[!][0m Processing chunks: 36/103   [1;93m[!][0m Processing chunks: 37/103   [1;93m[!][0m Processing chunks: 38/103   [1;93m[!][0m Processing chunks: 39/103   [1;93m[!][0m Processing chunks: 40/103   [1;93m[!][0m Processing chunks: 41/103   [1;93m[!][0m Processing chunks: 42/103   [1;93m[!][0m Processing chunks: 43/103   [1;93m[!][0m Processing chunks: 44/103   [1;93m[!][0m Processing chunks: 45/103   [1;93m[!][0m Processing chunks: 46/103   [1;93m[!][0m Processing chunks: 47/103   [1;93m[!][0m Processing chunks: 48/103   [1;93m[!][0m Processing chunks: 49/103   [1;93m[!][0m Processing chunks: 50/103   [1;93m[!][0m Processing chunks: 51/103   [1;93m[!][0m Processing chunks: 52/103   [1;93m[!][0m Processing chunks: 53/103   [1;93m[!][0m Processing chunks: 54/103   [1;93m[!][0m Processing chunks: 55/103   [1;93m[!][0m Processing chunks: 56/103   [1;93m[!][0m Processing chunks: 57/103   [1;93m[!][0m Processing chunks: 58/103   [1;93m[!][0m Processing chunks: 59/103   [1;93m[!][0m Processing chunks: 60/103   [1;93m[!][0m Processing chunks: 61/103   [1;93m[!][0m Processing chunks: 62/103   [1;93m[!][0m Processing chunks: 63/103   [1;93m[!][0m Processing chunks: 64/103   [1;93m[!][0m Processing chunks: 65/103   [1;93m[!][0m Processing chunks: 66/103   [1;93m[!][0m Processing chunks: 67/103   [1;93m[!][0m Processing chunks: 68/103   [1;93m[!][0m Processing chunks: 69/103   [1;93m[!][0m Processing chunks: 70/103   [1;93m[!][0m Processing chunks: 71/103   [1;93m[!][0m Processing chunks: 72/103   [1;93m[!][0m Processing chunks: 73/103   [1;93m[!][0m Processing chunks: 74/103   [1;93m[!][0m Processing chunks: 75/103   [1;93m[!][0m Processing chunks: 76/103   [1;93m[!][0m Processing chunks: 77/103   [1;93m[!][0m Processing chunks: 78/103   [1;93m[!][0m Processing chunks: 79/103   [1;93m[!][0m Processing chunks: 80/103   [1;93m[!][0m Processing chunks: 81/103   [1;93m[!][0m Processing chunks: 82/103   [1;93m[!][0m Processing chunks: 83/103   [1;93m[!][0m Processing chunks: 84/103   [1;93m[!][0m Processing chunks: 85/103   [1;93m[!][0m Processing chunks: 86/103   [1;93m[!][0m Processing chunks: 87/103   [1;93m[!][0m Processing chunks: 88/103   [1;93m[!][0m Processing chunks: 89/103   [1;93m[!][0m Processing chunks: 90/103   [1;93m[!][0m Processing chunks: 91/103   [1;93m[!][0m Processing chunks: 92/103   [1;93m[!][0m Processing chunks: 93/103   [1;93m[!][0m Processing chunks: 94/103   [1;93m[!][0m Processing chunks: 95/103   [1;93m[!][0m Processing chunks: 96/103   [1;93m[!][0m Processing chunks: 97/103   [1;93m[!][0m Processing chunks: 98/103   [1;93m[!][0m Processing chunks: 99/103   [1;93m[!][0m Processing chunks: 100/103   [1;93m[!][0m Processing chunks: 101/103   [1;93m[!][0m Processing chunks: 102/103   [1;93m[!][0m Processing chunks: 103/103   [1;93m[!][0m No parameters were discovered.
+
+[19:34:54] arjun parameter discovery done
+[19:34:54] skip theHarvester (missing)
+[19:36:02] sherlock: 0
+0 platforms
+[19:36:05] socialscan: 9 results
+[19:36:05] === P2.7 SSL/TLS analysis ===
+[19:36:05] testssl done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_193156/http/testssl_*
+[19:36:05] sslyze done
+[19:36:05] sslscan done
+[19:36:05] === P2.8 API surface discovery ===
+[19:36:21] P2.8 API surface: 0 endpoints found (swagger/openapi/graphql/actuator)
+[19:36:23] GraphQL introspection: 0
+0 endpoints open
+[19:36:23] P2.8 paramspider parameter mining
+[33m[INFO][0m Fetching URLs for [36mscanme.nmap.org[0m
+[33m[INFO][0m Found [32m119[0m URLs for [36mscanme.nmap.org[0m
+[33m[INFO][0m Cleaning URLs for [36mscanme.nmap.org[0m
+[33m[INFO][0m Found [32m82[0m URLs after cleaning
+[33m[INFO][0m Extracting URLs with parameters
+[33m[INFO][0m Saved cleaned URLs to [36mresults/scanme.nmap.org.txt[0m
+[19:36:39] paramspider: 12 param URLs
+[19:36:39] === P3 port scan (ACTIVE) ===
+45.33.32.156:21
+45.33.32.156:1723
+45.33.32.156:554
+45.33.32.156:22
+45.33.32.156:9929
+45.33.32.156:80
+[19:36:47] naabu open: 6
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-10-02 19:36 +0700
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.29s latency).
+Not shown: 993 closed tcp ports (reset)
+PORT     STATE    SERVICE    VERSION
+21/tcp   open     tcpwrapped
+22/tcp   open     ssh        OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   1024 ac:00:a0:1a:82:ff:cc:55:99:dc:67:2b:34:97:6b:75 (DSA)
+|   2048 20:3d:2d:44:62:2a:b0:5a:9d:b5:b3:05:14:c2:a6:b2 (RSA)
+|   256 96:02:bb:5e:57:54:1c:4e:45:2f:56:4c:4a:24:b2:57 (ECDSA)
+|_  256 33:fa:91:0f:e0:e1:7b:1f:6d:05:a2:b0:f1:54:41:56 (ED25519)
+25/tcp   filtered smtp
+80/tcp   open     http       Apache httpd 2.4.7 ((Ubuntu))
+|_http-favicon: Nmap Project
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+|_http-title: Go ahead and ScanMe!
+554/tcp  open     rtsp?
+1723/tcp open     tcpwrapped
+9929/tcp open     nping-echo Nping echo
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 116.89 seconds
+[19:38:44] nmap done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_193156/ports/nmap.txt
+[19:38:44] nmap UDP top-50 scan (cap_net_raw — no root needed)
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-10-02 19:38 +0700
+Warning: 45.33.32.156 giving up on port because retransmission cap hit (6).
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.35s latency).
+Not shown: 38 closed udp ports (port-unreach)
+PORT      STATE         SERVICE         VERSION
+53/udp    open          domain          Unbound (generic dns response: REFUSED)
+68/udp    open|filtered dhcpc
+123/udp   open          ntp             NTP v4 (secondary server)
+500/udp   open|filtered isakmp
+593/udp   open|filtered http-rpc-epmap
+997/udp   open|filtered maitrd
+1433/udp  open|filtered ms-sql-s
+1701/udp  open|filtered L2TP
+1900/udp  open|filtered upnp
+5060/udp  open|filtered sip
+5353/udp  open|filtered zeroconf
+20031/udp open|filtered bakbonenetvault
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 139.68 seconds
+[19:41:03] nmap UDP done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_193156/ports/nmap_udp.txt
+[19:41:03] === P4 crawl ===
+[19:41:04] robots/sitemap fetched -> crawl/
+http://scanme.nmap.org
+http://scanme.nmap.org/shared/js/nst.js
+http://scanme.nmap.org/shared/css/nst-foot.css?v=2
+http://scanme.nmap.org/site.css
+http://scanme.nmap.org/shared/css/nst.css?v=2
+[19:41:19] katana urls: 5
+[19:41:19] hakrawler urls: 86
+[19:41:21] gospider done
+[19:41:21] === P4.5 stealth scraping ===
+[2026-10-02 19:41:21] INFO: Fetched (200) <GET http://scanme.nmap.org/> (referer: https://www.google.com/)
+[SCRAPLING] http://scanme.nmap.org FAILED: 'Response' object has no attribute 'content'
+[19:41:21] scrapling stealth scrape done
+[19:41:21] === P4.7 JS endpoint extraction (linkfinder) ===
+[19:41:21] linkfinder JS endpoints extracted -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_193156/crawl/linkfinder_*
+[19:41:21] === P4.8 vhost discovery (Host brute) ===
+flag provided but not defined: -max-time
+Fuzz Faster U Fool - 2.1.0-dev
+
+HTTP OPTIONS:
+  -H                  Header `"Name: Value"`, separated by colon. Multiple -H flags are accepted.
+  -X                  HTTP method to use
+  -b                  Cookie data `"NAME1=VALUE1; NAME2=VALUE2"` for copy as curl functionality.
+  -cc                 Client cert for authentication. Client key needs to be defined as well for this to work
+  -ck                 Client key for authentication. Client certificate needs to be defined as well for this to work
+  -d                  POST data
+  -http2              Use HTTP2 protocol (default: false)
+  -ignore-body        Do not fetch the response content. (default: false)
+  -r                  Follow redirects (default: false)
+  -raw                Do not encode URI (default: false)
+  -recursion          Scan recursively. Only FUZZ keyword is supported, and URL (-u) has to end in it. (default: false)
+  -recursion-depth    Maximum recursion depth. (default: 0)
+  -recursion-strategy Recursion strategy: "default" for a redirect based, and "greedy" to recurse on all matches (default: default)
+  -replay-proxy       Replay matched requests using this proxy.
+  -sni                Target TLS SNI, does not support FUZZ keyword
+  -timeout            HTTP request timeout in seconds. (default: 10)
+  -u                  Target URL
+  -x                  Proxy URL (SOCKS5 or HTTP). For example: http://127.0.0.1:8080 or socks5://127.0.0.1:8080
+
+GENERAL OPTIONS:
+  -V                  Show version information. (default: false)
+  -ac                 Automatically calibrate filtering options (default: false)
+  -acc                Custom auto-calibration string. Can be used multiple times. Implies -ac
+  -ach                Per host autocalibration (default: false)
+  -ack                Autocalibration keyword (default: FUZZ)
+  -acs                Custom auto-calibration strategies. Can be used multiple times. Implies -ac
+  -c                  Colorize output. (default: false)
+  -config             Load configuration from a file
+  -json               JSON output, printing newline-delimited JSON records (default: false)
+  -maxtime            Maximum running time in seconds for entire process. (default: 0)
+  -maxtime-job        Maximum running time in seconds per job. (default: 0)
+  -noninteractive     Disable the interactive console functionality (default: false)
+  -p                  Seconds of `delay` between requests, or a range of random delay. For example "0.1" or "0.1-2.0"
+  -rate               Rate of requests per second (default: 0)
+  -s                  Do not print additional information (silent mode) (default: false)
+  -sa                 Stop on all error cases. Implies -sf and -se. (default: false)
+  -scraperfile        Custom scraper file path
+  -scrapers           Active scraper groups (default: all)
+  -se                 Stop on spurious errors (default: false)
+  -search             Search for a FFUFHASH payload from ffuf history
+  -sf                 Stop when > 95% of responses return 403 Forbidden (default: false)
+  -t                  Number of concurrent threads. (default: 40)
+  -v                  Verbose output, printing full URL and redirect location (if any) with the results. (default: false)
+
+MATCHER OPTIONS:
+  -mc                 Match HTTP status codes, or "all" for everything. (default: 200-299,301,302,307,401,403,405,500)
+  -ml                 Match amount of lines in response
+  -mmode              Matcher set operator. Either of: and, or (default: or)
+  -mr                 Match regexp
+  -ms                 Match HTTP response size
+  -mt                 Match how many milliseconds to the first response byte, either greater or less than. EG: >100 or <100
+  -mw                 Match amount of words in response
+
+FILTER OPTIONS:
+  -fc                 Filter HTTP status codes from response. Comma separated list of codes and ranges
+  -fl                 Filter by amount of lines in response. Comma separated list of line counts and ranges
+  -fmode              Filter set operator. Either of: and, or (default: or)
+  -fr                 Filter regexp
+  -fs                 Filter HTTP response size. Comma separated list of sizes and ranges
+  -ft                 Filter by number of milliseconds to the first response byte, either greater or less than. EG: >100 or <100
+  -fw                 Filter by amount of words in response. Comma separated list of word counts and ranges
+
+INPUT OPTIONS:
+  -D                  DirSearch wordlist compatibility mode. Used in conjunction with -e flag. (default: false)
+  -e                  Comma separated list of extensions. Extends FUZZ keyword.
+  -enc                Encoders for keywords, eg. 'FUZZ:urlencode b64encode'
+  -ic                 Ignore wordlist comments (default: false)
+  -input-cmd          Command producing the input. --input-num is required when using this input method. Overrides -w.
+  -input-num          Number of inputs to test. Used in conjunction with --input-cmd. (default: 100)
+  -input-shell        Shell to be used for running command
+  -mode               Multi-wordlist operation mode. Available modes: clusterbomb, pitchfork, sniper (default: clusterbomb)
+  -request            File containing the raw http request
+  -request-proto      Protocol to use along with raw request (default: https)
+  -w                  Wordlist file path and (optional) keyword separated by colon. eg. '/path/to/wordlist:KEYWORD'
+
+OUTPUT OPTIONS:
+  -audit-log          Write audit log containing all requests, responses and config
+  -debug-log          Write all of the internal logging to the specified file.
+  -o                  Write output to file
+  -od                 Directory path to store matched results to.
+  -of                 Output file format. Available formats: json, ejson, html, md, csv, ecsv (or, 'all' for all formats) (default: json)
+  -or                 Don't create the output file if we don't have results (default: false)
+
+EXAMPLE USAGE:
+  Fuzz file paths from wordlist.txt, match all responses but filter out those with content-size 42.
+  Colored, verbose output.
+    ffuf -w wordlist.txt -u https://example.org/FUZZ -mc all -fs 42 -c -v
+
+  Fuzz Host-header, match HTTP 200 responses.
+    ffuf -w hosts.txt -u https://example.org/ -H "Host: FUZZ" -mc 200
+
+  Fuzz POST JSON data. Match all responses not containing text "error".
+    ffuf -w entries.txt -u https://example.org/ -X POST -H "Content-Type: application/json" \
+      -d '{"name": "FUZZ", "anotherkey": "anothervalue"}' -fr "error"
+
+  Fuzz multiple locations. Match only responses reflecting the value of "VAL" keyword. Colored.
+    ffuf -w params.txt:PARAM -w values.txt:VAL -u https://example.org/?PARAM=VAL -mr "VAL" -c
+
+  More information and examples: https://github.com/ffuf/ffuf
+
+[19:41:21] P4.8 vhost discovery: 0 vhosts responded across 1 hosts (Host: FUZZ.scanme.nmap.org)
+[19:41:21] === P5.5 cloud storage discovery ===
+[19:41:22] cloud_enum done -> 0
+0 hits
+[19:41:22] s3scanner done -> 0 results
+[19:41:22] === P6 nuclei (ACTIVE) ===
+[19:41:22] nuclei-templates present (13742 yaml)
+[0:00:05] | Templates: 5689 | Hosts: 1 | RPS: 249 | Matched: 0 | Errors: 0 | Requests: 1312/14302 (9%)
+[0:00:10] | Templates: 5689 | Hosts: 1 | RPS: 220 | Matched: 0 | Errors: 2 | Requests: 2265/14302 (15%)
+[0:00:15] | Templates: 5689 | Hosts: 1 | RPS: 208 | Matched: 0 | Errors: 3 | Requests: 3176/14302 (22%)
+[0:00:20] | Templates: 5689 | Hosts: 1 | RPS: 203 | Matched: 0 | Errors: 9 | Requests: 4116/14302 (28%)
+[0:00:25] | Templates: 5689 | Hosts: 1 | RPS: 199 | Matched: 0 | Errors: 9 | Requests: 5047/14302 (35%)
+[0:00:30] | Templates: 5689 | Hosts: 1 | RPS: 199 | Matched: 0 | Errors: 10 | Requests: 6043/14302 (42%)
+[0:00:35] | Templates: 5689 | Hosts: 1 | RPS: 198 | Matched: 0 | Errors: 13 | Requests: 7005/14302 (48%)
+[0:00:40] | Templates: 5689 | Hosts: 1 | RPS: 202 | Matched: 0 | Errors: 13 | Requests: 8154/14302 (57%)
+[0:00:45] | Templates: 5689 | Hosts: 1 | RPS: 197 | Matched: 0 | Errors: 13 | Requests: 8942/14302 (62%)
+[0:00:50] | Templates: 5689 | Hosts: 1 | RPS: 196 | Matched: 0 | Errors: 13 | Requests: 9883/14302 (69%)
+[[92mssh-weak-algo-supported[0m] [[94mjavascript[0m] [[33mmedium[0m] scanme.nmap.org:22
+[[92mCVE-2023-48795[0m] [[94mjavascript[0m] [[33mmedium[0m] scanme.nmap.org:22 [[96m"Vulnerable to Terrapin"[0m]
+[0:00:55] | Templates: 5689 | Hosts: 1 | RPS: 199 | Matched: 2 | Errors: 67 | Requests: 11046/14302 (77%)
+[0:01:00] | Templates: 5689 | Hosts: 1 | RPS: 195 | Matched: 2 | Errors: 67 | Requests: 11795/14302 (82%)
+[0:01:05] | Templates: 5689 | Hosts: 1 | RPS: 191 | Matched: 2 | Errors: 67 | Requests: 12518/14302 (87%)
+[0:01:10] | Templates: 5689 | Hosts: 1 | RPS: 187 | Matched: 2 | Errors: 67 | Requests: 13176/14302 (92%)
+[0:01:15] | Templates: 5689 | Hosts: 1 | RPS: 183 | Matched: 2 | Errors: 67 | Requests: 13844/14302 (96%)
+[0:01:20] | Templates: 5689 | Hosts: 1 | RPS: 177 | Matched: 2 | Errors: 69 | Requests: 14261/14302 (99%)
+[0:01:25] | Templates: 5689 | Hosts: 1 | RPS: 167 | Matched: 2 | Errors: 69 | Requests: 14267/14302 (99%)
+[0:01:27] | Templates: 5689 | Hosts: 1 | RPS: 164 | Matched: 2 | Errors: 69 | Requests: 14267/14302 (99%)
+[0:01:27] | Templates: 5689 | Hosts: 1 | RPS: 164 | Matched: 2 | Errors: 69 | Requests: 14267/14302 (99%)
+[19:42:51] nuclei hits: 2
+[19:42:51] === P6.5 XSS + injection scanning ===
+[19:42:58] dalfox XSS scan done (500 urls)
+[19:42:58] skip commix (missing)
+[19:42:58] no WordPress detected — skip wpscan
+[19:42:58] === P7 secret scanning ===
+[19:42:58] P7 secret targets: 4 URLs
+[19:43:00] P7 content downloaded: 4 files -> secrets/content/
+[90m7:43PM[0m [32mINF[0m [1mscanned ~11820 bytes (11.82 KB) in 46.3ms[0m
+[90m7:43PM[0m [32mINF[0m [1mno leaks found[0m
+[19:43:00] gitleaks: 0 findings
+[19:43:00] P7 regex secret hits: 0
+[19:43:00] === P8 LTX2 PoC index ===
+[19:43:00] index copied (123 rows)
+[19:43:00] === P9 EXPLOIT (auto-chain from recon) ===
+[19:43:00] P9a param URLs extracted: 8
+[19:43:00] P9b sqlmap batch SQLi scan
+[19:43:08] P9b sqlmap done
+[19:43:08] P9c sqli-probe (custom — error-based)
+[19:44:17] P9c sqli-probe done
+[19:44:17] P9d lfi-scanner (custom — path traversal)
+[19:44:49] P9d lfi-scanner done
+[19:44:49] P9e ssti-detect (custom — 15+ engines)
+[19:45:40] P9e ssti-detect done
+[19:45:40] P9f ssrf-probe (custom — metadata + localhost)
+[19:45:54] P9f ssrf-probe done
+[19:45:54] P9g auth-boundary (endpoint classification)
+[19:45:59] P9g auth-boundary done
+[19:45:59] P9h no JWT tokens found in JS
+[19:45:59] P9i nosqli-probe (custom — operator/regex/error-based)
+[19:46:20] P9i nosqli hits: 0
+0
+[19:46:20] P9i nosqlmap available for interactive deep-dive (nosqlmap --attack 1)
+[19:46:20] P9j gopherus available (run manually for gopher:// RCE payloads)
+[19:46:20] P9j ssrfmap available (run manually: ssrfmap -r request.txt -p url)
+[19:46:20] P9k no login pages found
+[19:46:20] P9l manual exploit targets generated → exploit/manual_targets.txt
+[19:46:20] P9m open-redirect (custom — redirect bypass)
+[19:46:29] P9m open-redirect done
+[19:46:29] P9n xxe-probe (custom — entity injection)
+[19:47:08] P9n xxe-probe done
+[19:47:08] P9o host-header injection (custom — header poisoning)
+[19:47:14] P9o host-header done
+[19:47:14] P9p hpp (custom — parameter pollution)
+[19:47:29] P9p hpp done
+[19:47:29] P9q prototype-pollution (custom — JS proto pollution)
+[19:47:35] P9q prototype-pollution done
+[19:47:35] P9r websocket-hijack (custom — CSWSH)
+[19:47:35] P9r websocket-hijack done
+[19:47:35] P9s csp-check (custom — CSP bypass analysis)
+[19:47:36] P9s csp-check done
+[19:47:36] P9t clickjack-check (custom — iframe clickjacking)
+[19:47:36] P9t clickjack-check done
+[19:47:36] P9u cors-check (existing — CORS misconfig)
+[19:47:38] P9u cors-check done
+[19:47:38] P9u rate-limit-test (existing — rate limit probe)
+[19:47:50] P9u rate-limit-test done
+[19:47:50] P9v deser-probe (custom — serialized gadget payloads)
+[19:48:09] P9v deser hits: 0
+0
+[19:48:09] P9w no upload endpoints found (skip)
+[19:48:09] P9 exploit phase complete (19 vector blocks: 9a-9w)
+[19:48:09] === SUMMARY ===
+[19:48:09] done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_193156

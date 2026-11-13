@@ -1,0 +1,7 @@
+[apache-mod-negotiation-listing:exposed_files] [http] [low] http://scanme.nmap.org/index ["index.html"] [path="/index"]
+[ssh-cbc-mode-ciphers] [javascript] [low] scanme.nmap.org:22
+[ssh-weakkey-exchange-algo] [javascript] [low] scanme.nmap.org:22
+[ssh-weak-mac-algo] [javascript] [low] scanme.nmap.org:22
+[ssh-diffie-hellman-logjam] [javascript] [low] scanme.nmap.org:22
+[ssh-weak-algo-supported] [javascript] [medium] scanme.nmap.org:22
+[CVE-2023-48795] [javascript] [medium] scanme.nmap.org:22 ["Vulnerable to Terrapin"]

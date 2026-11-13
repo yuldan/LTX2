@@ -1,0 +1,319 @@
+[22:22:39] httpx resolved -> httpx-toolkit
+[22:22:39] amass resolved -> /usr/lib/amass/amass
+[22:22:39] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_222239  full=0 brute=0 stealth=1 threads=40
+[22:22:39] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[22:22:59] subfinder: 1 subs
+ERROR: HTTP Error 502: Bad Gateway
+[22:23:01] certspotter: 0
+[22:23:01] skip massdns (missing or no wordlist)
+[22:23:01] P1 total unique: 2
+[22:23:01] === P1.5 historical URL discovery ===
+time="2026-09-30T22:23:01+07:00" level=warning msg="error reading config: Config file /home/jelangkung/.gau.toml not found, using default config"
+[22:25:29] gau wayback urls: 253
+[22:25:29] === P1.5b subdomain permutation (dnsgen) ===
+[22:25:29] dnsgen permutations: 4001
+[22:25:30] permutations resolved: 0
+[22:25:30] === P1.7 reverse IP + ASN ===
+[22:25:33] reverse IP: 0
+0 results
+[22:25:33] ASN: error getting result
+[22:25:33] === P2 resolve + http probe ===
+[WRN] 2 domains failed to resolve (consider increasing -retry or reducing -threads)
+[22:25:33] dnsx resolved: 0
+[22:25:33] dnsx returned 0 — falling back to dig
+[22:25:34] dig fallback resolved: 1
+http://scanme.nmap.org [[32m200[0m] [[36mGo ahead and ScanMe![0m] [[35mApache HTTP Server:2.4.7,Ubuntu[0m]
+[22:25:37] httpx alive: 1
+[22:25:41] whatweb done
+
+                 ?              ,.   (   .      )        .      "
+         __        ??          ("     )  )'     ,'        )  . (`     '`
+    (___()'`;   ???          .; )  ' (( (" )    ;(,     ((  (  ;)  "  )")
+    /,___ /`                 _"., ,._'_.,)_(..,( . )_  _' )_') (. _..( ' )
+    \\   \\                 |____|____|____|____|____|____|____|____|____|
+
+                                ~ WAFW00F : v2.4.2 ~
+                    ~ Sniffing Web Application Firewalls since 2009 ~
+
+[*] Checking http://scanme.nmap.org
+[+] Generic Detection results:
+[-] No WAF detected by the generic detection
+[~] Number of requests: 7
+[22:25:48] wafw00f done
+[22:25:48] === P2.5 parameter discovery + OSINT ===
+[92m    _
+   /_| _ '
+  (  |/ /(//) v2.2.7
+      _/      [0m
+
+[1;97m[*][0m Scanning 0/1: http://scanme.nmap.org
+[1;97m[*][0m Probing the target for stability
+[1;32m[+][0m Extracted 1 parameter from response for testing: q
+[1;93m[!][0m Processing chunks: 1/103   [1;93m[!][0m Processing chunks: 2/103   [1;93m[!][0m Processing chunks: 3/103   [1;93m[!][0m Processing chunks: 4/103   [1;93m[!][0m Processing chunks: 5/103   [1;93m[!][0m Processing chunks: 6/103   [1;93m[!][0m Processing chunks: 7/103   [1;93m[!][0m Processing chunks: 8/103   [1;93m[!][0m Processing chunks: 9/103   [1;93m[!][0m Processing chunks: 10/103   [1;93m[!][0m Processing chunks: 11/103   [1;93m[!][0m Processing chunks: 12/103   [1;93m[!][0m Processing chunks: 13/103   [1;93m[!][0m Processing chunks: 14/103   [1;93m[!][0m Processing chunks: 15/103   [1;93m[!][0m Processing chunks: 16/103   [1;93m[!][0m Processing chunks: 17/103   [1;93m[!][0m Processing chunks: 18/103   [1;93m[!][0m Processing chunks: 19/103   [1;93m[!][0m Processing chunks: 20/103   [1;93m[!][0m Processing chunks: 21/103   [1;93m[!][0m Processing chunks: 22/103   [1;93m[!][0m Processing chunks: 23/103   [1;93m[!][0m Processing chunks: 24/103   [1;93m[!][0m Processing chunks: 25/103   [1;93m[!][0m Processing chunks: 26/103   [1;93m[!][0m Processing chunks: 27/103   [1;93m[!][0m Processing chunks: 28/103   [1;93m[!][0m Processing chunks: 29/103   [1;93m[!][0m Processing chunks: 30/103   [1;93m[!][0m Processing chunks: 31/103   [1;93m[!][0m Processing chunks: 32/103   [1;93m[!][0m Processing chunks: 33/103   [1;93m[!][0m Processing chunks: 34/103   [1;93m[!][0m Processing chunks: 35/103   [1;93m[!][0m Processing chunks: 36/103   [1;93m[!][0m Processing chunks: 37/103   [1;93m[!][0m Processing chunks: 38/103   [1;93m[!][0m Processing chunks: 39/103   [1;93m[!][0m Processing chunks: 40/103   [1;93m[!][0m Processing chunks: 41/103   [1;93m[!][0m Processing chunks: 42/103   [1;93m[!][0m Processing chunks: 43/103   [1;93m[!][0m Processing chunks: 44/103   [1;93m[!][0m Processing chunks: 45/103   [1;93m[!][0m Processing chunks: 46/103   [1;93m[!][0m Processing chunks: 47/103   [1;93m[!][0m Processing chunks: 48/103   [1;93m[!][0m Processing chunks: 49/103   [1;93m[!][0m Processing chunks: 50/103   [1;93m[!][0m Processing chunks: 51/103   [1;93m[!][0m Processing chunks: 52/103   [1;93m[!][0m Processing chunks: 53/103   [1;93m[!][0m Processing chunks: 54/103   [1;93m[!][0m Processing chunks: 55/103   [1;93m[!][0m Processing chunks: 56/103   [1;93m[!][0m Processing chunks: 57/103   [1;93m[!][0m Processing chunks: 58/103   [1;93m[!][0m Processing chunks: 59/103   [1;93m[!][0m Processing chunks: 60/103   [1;93m[!][0m Processing chunks: 61/103   [1;93m[!][0m Processing chunks: 62/103   [1;93m[!][0m Processing chunks: 63/103   [1;93m[!][0m Processing chunks: 64/103   [1;93m[!][0m Processing chunks: 65/103   [1;93m[!][0m Processing chunks: 66/103   [1;93m[!][0m Processing chunks: 67/103   [1;93m[!][0m Processing chunks: 68/103   [1;93m[!][0m Processing chunks: 69/103   [1;93m[!][0m Processing chunks: 70/103   [1;93m[!][0m Processing chunks: 71/103   [1;93m[!][0m Processing chunks: 72/103   [1;93m[!][0m Processing chunks: 73/103   [1;93m[!][0m Processing chunks: 74/103   [1;93m[!][0m Processing chunks: 75/103   [1;93m[!][0m Processing chunks: 76/103   [1;93m[!][0m Processing chunks: 77/103   [1;93m[!][0m Processing chunks: 78/103   [1;93m[!][0m Processing chunks: 79/103   [1;93m[!][0m Processing chunks: 80/103   [1;93m[!][0m Processing chunks: 81/103   [1;93m[!][0m Processing chunks: 82/103   [1;93m[!][0m Processing chunks: 83/103   [1;93m[!][0m Processing chunks: 84/103   [1;93m[!][0m Processing chunks: 85/103   [1;93m[!][0m Processing chunks: 86/103   [1;93m[!][0m Processing chunks: 87/103   [1;93m[!][0m Processing chunks: 88/103   [1;93m[!][0m Processing chunks: 89/103   [1;93m[!][0m Processing chunks: 90/103   [1;93m[!][0m Processing chunks: 91/103   [1;93m[!][0m Processing chunks: 92/103   [1;93m[!][0m Processing chunks: 93/103   [1;93m[!][0m Processing chunks: 94/103   [1;93m[!][0m Processing chunks: 95/103   [1;93m[!][0m Processing chunks: 96/103   [1;93m[!][0m Processing chunks: 97/103   [1;93m[!][0m Processing chunks: 98/103   [1;93m[!][0m Processing chunks: 99/103   [1;93m[!][0m Processing chunks: 100/103   [1;93m[!][0m Processing chunks: 101/103   [1;93m[!][0m Processing chunks: 102/103   [1;93m[!][0m Processing chunks: 103/103   [1;93m[!][0m No parameters were discovered.
+
+[22:25:54] arjun parameter discovery done
+2026-09-30 22:26:19,100 - theHarvester.discovery.hudsonrocksearch - INFO - Starting Hudson Rock processing for: scanme.nmap.org
+2026-09-30 22:26:19,100 - theHarvester.discovery.hudsonrocksearch - INFO - Starting Hudson Rock search for: scanme.nmap.org
+2026-09-30 22:26:24,308 - theHarvester.discovery.hudsonrocksearch - INFO - Domain statistics: 0 total compromised, 0 employees, 0 users
+2026-09-30 22:26:25,309 - theHarvester.discovery.hudsonrocksearch - INFO - Hudson Rock search completed. Found 0 hosts, 0 IPs, 0 emails
+2026-09-30 22:26:25,310 - theHarvester.discovery.hudsonrocksearch - INFO - Hudson Rock processing completed successfully: 0 hosts, 0 IPs, 0 emails, 0 stealers
+Read proxies.yaml from /etc/theHarvester/proxies.yaml
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 4.11.1                                             *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+
+[*] Target: scanme.nmap.org 
+
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to process bevigil search for word: 'scanme.nmap.org'
+Error Message: 
+[!] Missing API key for bevigil. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for Bitbucket. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to process bufferoverun search for word: 'scanme.nmap.org'
+Error Message: 
+[!] Missing API key for bufferoverun. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to perform BuiltWith search for word: 'scanme.nmap.org'
+A Missing Key Error occurred in builtwith: 
+[!] Missing API key for BuiltWith. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to process brave search for word: 'scanme.nmap.org'
+Error Message: 
+[!] Missing API key for Brave Search. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Censys API key is missing or invalid: 
+[!] Missing API key for Censys ID and/or Secret. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing key error occurred in criminalip: 
+[!] Missing API key for criminalip. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in dehashed: 
+[!] Missing API key for Dehashed. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for DNSDumpster. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in dymo: 
+[!] Missing API key for dymo. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in fullhunt: 
+[!] Missing API key for fullhunt. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Error initializing SearchGithubCode: 
+[!] Missing API key for Github. 
+A Missing Key error occurred in github-code: 
+[!] Missing API key for Github. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for HaveIBeenPwned. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter: 
+[!] Missing API key for Hunter. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter How: 
+[!] Missing API key for hunterhow. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in intelx: 
+[!] Missing API key for Intelx. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+[*] Mojeek: No API key found, using default scraping mode.
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Netlas: 
+[!] Missing API key for netlas. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Unexpected error occurred in Onyphe module: 
+[!] Missing API key for onyphe. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in PentestTools search: 
+[!] Missing API key for PentestTools. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in ProjectDiscovery: 
+[!] Missing API key for ProjectDiscovery. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in RocketReach: 
+[!] Missing API key for RocketReach. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for SecurityScorecard. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred Security Trails: 
+[!] Missing API key for Securitytrail. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in sherlockeye: 
+[!] Missing API key for sherlockeye. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Shodan search: 
+[!] Missing API key for Shodan. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Tomba: 
+[!] Missing API key for Tomba Key and/or Secret. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in venacus search: 
+[!] Missing API key for Venacus. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in virustotal search: 
+[!] Missing API key for virustotal. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in whoisxml search: 
+[!] Missing API key for whoisxml. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in zoomeye: 
+[!] Missing API key for zoomeye. 
+[*] Searching Baidu. 
+Chaos API error: get access token here https://cloud.projectdiscovery.io
+[*] Searching Chaos. 
+	Searching results.
+[*] Searching Certspotter. 
+[*] Searching Duckduckgo. 
+[*] Searching CRTsh. 
+Fofa API error: [-700] 账号无效
+Failed to parse Fofa response: 
+[!] Missing API key for Fofa API (Invalid credentials). 
+[*] Searching Fofa. 
+[*] Searching Hackertarget. 
+[*] Searching Hudsonrock. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+[*] Searching Gitlab. 
+[*] Searching Leaklookup. 
+LeakIX API requires authentication: "Incorrect API Key"
+[*] Searching Mojeek. 
+[*] Searching Leakix. 
+[*] Searching Rapiddns. 
+[*] Searching Robtex. 
+[*] Searching ShodanInternetDB. 
+[*] Searching Subdomaincenter. 
+[*] Searching Commoncrawl. 
+[*] Searching Thc. 
+No response from ThreatCrowd API for: scanme.nmap.org
+[*] Searching Threatcrowd. 
+[*] Searching Subdomainfinderc99. 
+
+ An error occurred while processing a "work item": TypeError: string indices must be integers, not 'str'
+
+[*] Windvane API key not found. Using limited unauthenticated access.
+[*] Searching Windvane. 
+[*] Searching Yahoo. 
+[*] Searching Otx. 
+[*] Searching Waybackarchive. 
+
+[*] No LinkedIn users found.
+
+
+
+[*] LinkedIn Links found: 0
+---------------------
+
+[*] IPs found: 2
+-------------------
+45.33.32.156
+
+[*] No emails found.
+
+[*] No people found.
+
+[*] No hosts found.
+
+
+
+[*] Reporting started.
+[*] XML File saved.
+[*] JSON File saved.
+
+
+
+
+[*] Performing SecurityScorecard scan...
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+An exception has occurred in SecurityScorecard scanning: 
+[!] Missing API key for SecurityScorecard. 
+
+[*] Performing BuiltWith scan...
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for BuiltWith. 
+[22:27:43] theHarvester OSINT done
+[22:28:02] sherlock: 0
+0 platforms
+[22:28:05] socialscan: 9 results
+[22:28:05] === P2.7 SSL/TLS analysis ===
+[22:28:05] testssl done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_222239/http/testssl_*
+[22:28:05] sslyze done
+[22:28:05] sslscan done
+[22:28:05] === P3 port scan (ACTIVE) ===
+[22:28:06] === P4 crawl ===
+http://scanme.nmap.org
+http://scanme.nmap.org/shared/js/nst.js
+http://scanme.nmap.org/site.css
+http://scanme.nmap.org/shared/css/nst-foot.css
+http://scanme.nmap.org/shared/css/nst.css
+[22:28:18] katana urls: 5
+[22:28:20] hakrawler urls: 86
+[22:28:21] gospider done
+[22:28:21] === P4.5 stealth scraping ===
+[2026-09-30 22:28:22] INFO: Fetched (200) <GET http://scanme.nmap.org/> (referer: https://www.google.com/)
+[SCRAPLING] http://scanme.nmap.org FAILED: 'Response' object has no attribute 'content'
+[22:28:22] scrapling stealth scrape done
+[22:28:22] === P4.7 JS endpoint extraction (linkfinder) ===
+[22:28:24] linkfinder JS endpoints extracted -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_222239/crawl/linkfinder_*
+[22:28:24] === P5.5 cloud storage discovery ===
+[22:28:24] cloud_enum done -> 0
+0 hits
+[22:28:24] s3scanner done -> 0 results
+[22:28:24] === P6 nuclei (ACTIVE) ===
+[22:28:24] nuclei-templates present (13742 yaml)
+[0:00:05] | Templates: 5689 | Hosts: 1 | RPS: 194 | Matched: 0 | Errors: 0 | Requests: 1024/14302 (7%)
+[0:00:10] | Templates: 5689 | Hosts: 1 | RPS: 188 | Matched: 0 | Errors: 5 | Requests: 1929/14302 (13%)
+[0:00:15] | Templates: 5689 | Hosts: 1 | RPS: 183 | Matched: 0 | Errors: 6 | Requests: 2803/14302 (19%)
+[0:00:20] | Templates: 5689 | Hosts: 1 | RPS: 191 | Matched: 0 | Errors: 7 | Requests: 3878/14302 (27%)
+[0:00:25] | Templates: 5689 | Hosts: 1 | RPS: 188 | Matched: 0 | Errors: 9 | Requests: 4772/14302 (33%)
+[0:00:30] | Templates: 5689 | Hosts: 1 | RPS: 192 | Matched: 0 | Errors: 13 | Requests: 5824/14302 (40%)
+[0:00:35] | Templates: 5689 | Hosts: 1 | RPS: 193 | Matched: 0 | Errors: 17 | Requests: 6815/14302 (47%)
+[0:00:40] | Templates: 5689 | Hosts: 1 | RPS: 197 | Matched: 0 | Errors: 17 | Requests: 7954/14302 (55%)
+[0:00:45] | Templates: 5689 | Hosts: 1 | RPS: 188 | Matched: 0 | Errors: 17 | Requests: 8533/14302 (59%)
+[0:00:50] | Templates: 5689 | Hosts: 1 | RPS: 187 | Matched: 0 | Errors: 18 | Requests: 9436/14302 (65%)
+[[92mssh-weak-algo-supported[0m] [[94mjavascript[0m] [[33mmedium[0m] scanme.nmap.org:22
+[[92mCVE-2023-48795[0m] [[94mjavascript[0m] [[33mmedium[0m] scanme.nmap.org:22 [[96m"Vulnerable to Terrapin"[0m]
+[0:00:55] | Templates: 5689 | Hosts: 1 | RPS: 196 | Matched: 2 | Errors: 128 | Requests: 10846/14302 (75%)
+[0:01:00] | Templates: 5689 | Hosts: 1 | RPS: 187 | Matched: 2 | Errors: 128 | Requests: 11302/14302 (79%)
+[0:01:05] | Templates: 5689 | Hosts: 1 | RPS: 182 | Matched: 2 | Errors: 129 | Requests: 11931/14302 (83%)
+[0:01:10] | Templates: 5689 | Hosts: 1 | RPS: 179 | Matched: 2 | Errors: 131 | Requests: 12581/14302 (87%)
+[0:01:15] | Templates: 5689 | Hosts: 1 | RPS: 174 | Matched: 2 | Errors: 131 | Requests: 13122/14302 (91%)
+[0:01:20] | Templates: 5689 | Hosts: 1 | RPS: 168 | Matched: 2 | Errors: 131 | Requests: 13490/14302 (94%)
+[0:01:25] | Templates: 5689 | Hosts: 1 | RPS: 163 | Matched: 2 | Errors: 131 | Requests: 13943/14302 (97%)
+[0:01:30] | Templates: 5689 | Hosts: 1 | RPS: 157 | Matched: 2 | Errors: 132 | Requests: 14253/14302 (99%)
+[0:01:35] | Templates: 5689 | Hosts: 1 | RPS: 149 | Matched: 2 | Errors: 132 | Requests: 14272/14302 (99%)
+[0:01:40] | Templates: 5689 | Hosts: 1 | RPS: 142 | Matched: 2 | Errors: 132 | Requests: 14289/14302 (99%)
+[0:01:45] | Templates: 5689 | Hosts: 1 | RPS: 135 | Matched: 2 | Errors: 132 | Requests: 14295/14302 (99%)
+[0:01:47] | Templates: 5689 | Hosts: 1 | RPS: 133 | Matched: 2 | Errors: 132 | Requests: 14295/14302 (99%)
+[0:01:47] | Templates: 5689 | Hosts: 1 | RPS: 133 | Matched: 2 | Errors: 132 | Requests: 14295/14302 (99%)
+[22:30:13] nuclei hits: 2
+[22:30:13] === P6.5 XSS + injection scanning ===
+[22:30:20] dalfox XSS scan done
+[22:30:20] skip commix (missing)
+[22:30:20] no WordPress detected — skip wpscan
+[22:30:20] skip gh search (missing or not authed — run 'gh auth login')
+[22:30:20] === P7 secret scanning ===
+[22:30:20] gitleaks: available for repo-scan (use separately)
+[22:30:20] === P8 LTX2 PoC index ===
+[22:30:20] index copied (123 rows)
+[22:30:20] === SUMMARY ===
+[22:30:20] done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_222239

@@ -1,0 +1,24 @@
+sql_error	sql syntax
+sql_error	mysql_fetch
+sql_error	pg_query
+sql_error	ORA-
+sql_error	sqlite_
+sql_error	syntax error near
+sql_error	unclosed quotation
+sql_error	unterminated string
+sql_error	you have an error in your sql
+generic_error	fatal error
+generic_error	parse error
+generic_error	internal server error
+code_execution	traceback (most recent call last)
+code_execution	undefined function
+code_execution	call to undefined
+code_execution	nameerror:
+code_execution	attributeerror:
+code_execution	typeerror:
+time_based	sleep
+time_based	benchmark
+time_based	waitfor delay
+out_of_band	dns lookup
+out_of_band	http request to
+out_of_band	smtp connection

@@ -1,0 +1,27 @@
+# LTX-QUASAR env-leak path list — extracted from BluegraveClient RE (2026-10-02)
+# Probe each against alive hosts (P2.8). 200/301 = fetch + secret-pattern scan.
+# All paths appended to alive URL root.
+/.env
+/.env.local
+/.env.production
+/.env.development
+/.env.backup
+/.env.bak
+/.env.old
+/api/.env
+/src/.env
+/backend/.env
+/config/.env
+/.aws/credentials
+/.aws/config
+/info.php
+/phpinfo.php
+/config.php
+/wp-config.php
+/.env.example
+/admin/.env
+/app/.env
+/.git/config
+/composer.json
+/package.json
+/WEB-INF/web.xml

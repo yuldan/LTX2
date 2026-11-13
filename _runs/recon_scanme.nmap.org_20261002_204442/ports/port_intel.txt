@@ -1,0 +1,90 @@
+[port-intel] 15 open ports correlated (blitzstrike port_correlations)
+
+== PORT 21 — FTP ==
+  VULN: FTP anonymous access (ftp:anonymous)
+  VULN: FTP cleartext credentials exposure
+  VULN: CVE-2021-41773 - Apache path traversal (ProFTPD)
+  VULN: CVE-2020-9951 - Pure-FTPd stack buffer overflow
+  VULN: FTP bounce attack (PORT cmd to scan internal ports)
+  VULN: CVE-2011-1546 - gFTP arbitrary file overwrite
+  TOOL: nmap --script ftp* -p 21
+  TOOL: hydra -t 4 -V -u -L users.txt -P passwords.txt ftp://target
+  TOOL: dirbftp ftp://target
+  TOOL: ftp -A target (anonymous login)
+  TOOL: exploit/multi/ftp/proftpd_modcopy_rce
+
+== PORT 22 — SSH ==
+  VULN: SSH weak keys (RSA < 2048, DSA)
+  VULN: CVE-2024-3094 - xz backdoor (liblzma)
+  VULN: SSH brute force (user enumeration via timing)
+  VULN: SSH key disclosure via misconfigured permissions
+  VULN: CVE-2016-6210 - SSH slowloris (authentication timing)
+  VULN: SSH version detection for known vulnerabilities
+  TOOL: ssh-audit target 22
+  TOOL: ncrack -p 22 -U users.txt -P passwords.txt --delay 1s
+  TOOL: hydra -t 4 -V ssh://target
+  TOOL: medusa -h target -u admin -P passwords.txt -M ssh
+  TOOL: nmap --script ssh2-enum-algos -p 22 target
+
+== PORT 53 — DNS ==
+  VULN: DNS zone transfer (AXFR)
+  VULN: DNS cache poisoning (CVE-2008-1447)
+  VULN: DNSSEC issues (NSEC walker, NSEC3 rainbow table)
+  VULN: DNS tunneling for C2
+  VULN: DNS放大攻击 (amplification)
+  VULN: Subdomain enumeration via AXFR
+  TOOL: dig axfr @target domain.com
+  TOOL: fierce -dns domain.com -dnsserver target
+  TOOL: dnsrecon -d domain.com -n target -t axfr,brute
+  TOOL: nmap --script dns-zone-transfer -p 53 target
+  TOOL: sublist3r -d domain.com
+
+== PORT 67 — DHCP ==
+  VULN: DHCP starvation (exhaust IP pool)
+  VULN: DHCP rogue server
+  VULN: DHCP options injection
+  TOOL: dhcpig -i eth0 -d target -v
+  TOOL: nmap --script dhcp-discover -p 67 target
+
+== PORT 68 — BOOTP ==
+  VULN: BOOTP client enumeration
+  VULN: BOOTP rogue server
+
+== PORT 80 — HTTP ==
+  VULN: HTTP methods (PUT, DELETE, TRACE, CONNECT)
+  VULN: Directory listing enabled
+  VULN: HTTP/2 stream confusion
+  VULN: HTTP request smuggling (CL.TE, TE.CL)
+  VULN: HTTP parameter pollution
+  VULN: HTTP/2 rapid reset (CVE-2023-44487)
+  TOOL: nmap --script http* -p 80
+  TOOL: gobuster dir -u http://target -w words.txt
+  TOOL:  eyewitness -d -u http://target --headless
+  TOOL: wfuzz -c -w words.txt http://target/FUZZ
+  TOOL: nuclei -u http://target -t cves/
+
+== PORT 123 — NTP ==
+  VULN: NTP monlist amplification (CVE-2013-5211)
+  VULN: NTP Kiss-o'-Death
+  VULN: NTP version disclosure
+  TOOL: ntpdc -c monlist target
+  TOOL: nmap --script ntp-info -p 123
+  TOOL: autodetect -p ntp target
+
+== PORT 1433 — MSSQL ==
+  VULN: MSSQL xp_cmdshell RCE
+  VULN: MSSQL authentication bypass
+  VULN: CVE-2020-0618 - MSSQL RCE (SQL Agent)
+  VULN: MSSQL linked server abuse
+  VULN: MSSQL TDS protocol issues
+  VULN: SQL injection in TDS interface
+  TOOL: nmap --script ms-sql* -p 1433
+  TOOL: crackmapexec mssql target -u sa -p 'password'
+  TOOL: impacket-mssqlclient -u sa -p 'password' target
+  TOOL: sqlmap -u 'mssql://target' --risk=3 --level=5
+
+== PORT 1723 — PPTP ==
+  VULN: PPTP authentication bypass (CVE-2012-1886)
+  VULN: PPTP MPPE key recovery
+  VULN: PPTP MS-CHAPv2 vulnerabilities
+  TOOL: nmap --script pptp* -p 1723

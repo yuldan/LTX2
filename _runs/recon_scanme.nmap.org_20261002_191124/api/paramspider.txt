@@ -1,0 +1,12 @@
+
+           
+                                      _    __       
+   ___  ___ ________ ___ _  ___ ___  (_)__/ /__ ____
+  / _ \/ _ `/ __/ _ `/  ' \(_-</ _ \/ / _  / -_) __/
+ / .__/\_,_/_/  \_,_/_/_/_/___/ .__/_/\_,_/\__/_/   
+/_/                          /_/                    
+
+                              with <3 by @0xasm0d3us           
+    
+http://scanme.nmap.org/shared/css/?C=FUZZ
+http://scanme.nmap.org/http://blog.taddong.com/2011/10/hacking-vulnerable-web-applications.htmlhttp://www.irongeek.com/i.php?page=FUZZ

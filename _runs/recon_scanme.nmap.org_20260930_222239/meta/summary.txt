@@ -1,0 +1,50 @@
+target:    scanme.nmap.org
+run:       20260930_222239
+
+── Passive Discovery ──
+subs:      2
+perm subs: 4001
+wayback:   253
+reverseIP: 0
+0
+
+── Active Discovery ──
+resolved:  1
+alive:     1
+ports:     0
+crawl:     5
+hakrawler: 86
+js mine:   1 files
+
+── SSL/TLS ──
+testssl:   0
+0
+sslyze:    0
+0
+sslscan:   0
+0
+
+── Cloud ──
+cloud_enum: 0
+0 hits
+s3scanner:  0
+
+── OSINT ──
+sherlock:  0
+0
+socialscan: 9
+
+── Tool Outputs ──
+whatweb:   yes
+wafw00f:   no
+arjun:     no
+ffuf:      0
+0 results
+ferox:     0
+0 results
+nuclei:    2
+dalfox:    1
+nmap:      no
+scrapling: yes
+gh search: 0
+0 files

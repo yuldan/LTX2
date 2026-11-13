@@ -1,0 +1,10 @@
+=== A ===
+scanme.nmap.org.	1186	IN	A	45.33.32.156
+=== AAAA ===
+scanme.nmap.org.	2156	IN	AAAA	2600:3c01::f03c:91ff:fe18:bb2f
+=== NS ===
+=== MX ===
+=== TXT ===
+=== SOA ===
+=== CNAME ===
+=== CAA ===

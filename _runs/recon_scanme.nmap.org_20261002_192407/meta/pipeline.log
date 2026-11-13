@@ -1,0 +1,75 @@
+[19:24:07] httpx resolved -> httpx-toolkit
+[19:24:07] amass resolved -> /usr/lib/amass/amass
+[19:24:07] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_192407  full=0 brute=0 stealth=0 threads=40
+[19:24:07] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[19:24:36] subfinder: 1 subs
+ERROR: HTTP Error 502: Bad Gateway
+[19:24:39] certspotter: 0
+[19:24:39] jldc/anubis: 0 subs
+[19:24:40] otx: 0 subs
+[19:24:42] urlscan: 0 subs
+[19:24:43] rapiddns: 0 subs
+[19:24:44] hackertarget hosts: 1 subs
+[19:25:04] webarchive cdx: 1 subs
+[19:25:05] digitorus: 0 subs
+[19:25:20] threatminer: 0 subs
+[19:25:20] skip massdns (missing or no wordlist)
+[19:25:23] DNS records: 2 entries, 0 NS servers
+[19:25:23] skip NSEC walk (missing dnsrecon or NS)
+[19:25:23] P1 total unique: 2
+[19:25:23] === P1.5 historical URL discovery ===
+time="2026-10-02T19:25:23+07:00" level=warning msg="error reading config: Config file /home/jelangkung/.gau.toml not found, using default config"
+[19:26:21] gau wayback urls: 119
+[19:26:21] wayback-subs: +0 new subs (total now 2)
+[19:26:21] === P1.5b subdomain permutation (dnsgen) ===
+[19:26:22] dnsgen permutations: 4001
+[19:26:34] permutations resolved: 1
+[19:26:34] === P1.7 reverse IP + ASN ===
+[19:26:39] RIPEstat: 44 whois entries (free, no key)
+[19:26:40] skip RADB (no ASN resolved)
+[19:26:40] reverse IP: 11 results
+[19:26:40] ASN: error getting result
+[19:26:40] === P2 resolve + http probe ===
+scanme.nmap.org [[35mA[0m] [[32m45.33.32.156[0m] 
+[19:26:42] dnsx resolved: 1
+http://scanme.nmap.org [[32m200[0m] [[36mGo ahead and ScanMe![0m] [[35mApache HTTP Server:2.4.7,Ubuntu[0m]
+[19:26:45] httpx alive: 1
+[19:26:50] whatweb done
+[19:26:50] favicon hash: 0 (no favicon or mmh3 missing)
+
+                [1;97m______
+               [1;97m/      \
+              [1;97m(  W00f! )
+               [1;97m\  ____/
+               [1;97m,,    [1;92m__            [1;93m404 Hack Not Found
+           [1;96m|`-.__   [1;92m/ /                     [1;91m __     __
+           [1;96m/"  _/  [1;92m/_/                       [1;91m\ \   / /
+          [1;94m*===*    [1;92m/                          [1;91m\ \_/ /  [1;93m405 Not Allowed
+         [1;96m/     )__//                           [1;91m\   /
+    [1;96m/|  /     /---`                        [1;93m403 Forbidden
+    [1;96m\\/`   \ |                                 [1;91m/ _ \
+    [1;96m`\    /_\\_              [1;93m502 Bad Gateway  [1;91m/ / \ \  [1;93m500 Internal Error
+      [1;96m`_____``-`                             [1;91m/_/   \_\\
+
+                        [1;96m~ WAFW00F : [1;94mv2.4.2 ~[1;97m
+        The Web Application Firewall Fingerprinting Toolkit
+    [0m
+[*] Checking http://scanme.nmap.org
+[+] Generic Detection results:
+[-] No WAF detected by the generic detection
+[~] Number of requests: 7
+[19:26:54] wafw00f done
+[19:26:54] === P2.5 parameter discovery + OSINT ===
+[92m    _
+   /_| _ '
+  (  |/ /(//) v2.2.7
+      _/      [0m
+
+[1;97m[*][0m Scanning 0/1: http://scanme.nmap.org
+[1;97m[*][0m Probing the target for stability
+[1;32m[+][0m Extracted 1 parameter from response for testing: q
+[1;93m[!][0m Processing chunks: 1/103   [1;93m[!][0m Processing chunks: 2/103   [1;93m[!][0m Processing chunks: 3/103   [1;93m[!][0m Processing chunks: 4/103   [1;93m[!][0m Processing chunks: 5/103   [1;93m[!][0m Processing chunks: 6/103   [1;93m[!][0m Processing chunks: 7/103   [1;93m[!][0m Processing chunks: 8/103   [1;93m[!][0m Processing chunks: 9/103   [1;93m[!][0m Processing chunks: 10/103   [1;93m[!][0m Processing chunks: 11/103   [1;93m[!][0m Processing chunks: 12/103   [1;93m[!][0m Processing chunks: 13/103   [1;93m[!][0m Processing chunks: 14/103   [1;93m[!][0m Processing chunks: 15/103   [1;93m[!][0m Processing chunks: 16/103   [1;93m[!][0m Processing chunks: 17/103   [1;93m[!][0m Processing chunks: 18/103   [1;93m[!][0m Processing chunks: 19/103   [1;93m[!][0m Processing chunks: 20/103   [1;93m[!][0m Processing chunks: 21/103   [1;93m[!][0m Processing chunks: 22/103   [1;93m[!][0m Processing chunks: 23/103   [1;93m[!][0m Processing chunks: 24/103   [1;93m[!][0m Processing chunks: 25/103   [1;93m[!][0m Processing chunks: 26/103   [1;93m[!][0m Processing chunks: 27/103   [1;93m[!][0m Processing chunks: 28/103   [1;93m[!][0m Processing chunks: 29/103   [1;93m[!][0m Processing chunks: 30/103   [1;93m[!][0m Processing chunks: 31/103   [1;93m[!][0m Processing chunks: 32/103   [1;93m[!][0m Processing chunks: 33/103   [1;93m[!][0m Processing chunks: 34/103   [1;93m[!][0m Processing chunks: 35/103   [1;93m[!][0m Processing chunks: 36/103   [1;93m[!][0m Processing chunks: 37/103   [1;93m[!][0m Processing chunks: 38/103   [1;93m[!][0m Processing chunks: 39/103   [1;93m[!][0m Processing chunks: 40/103   [1;93m[!][0m Processing chunks: 41/103   [1;93m[!][0m Processing chunks: 42/103   [1;93m[!][0m Processing chunks: 43/103   [1;93m[!][0m Processing chunks: 44/103   [1;93m[!][0m Processing chunks: 45/103   [1;93m[!][0m Processing chunks: 46/103   [1;93m[!][0m Processing chunks: 47/103   [1;93m[!][0m Processing chunks: 48/103   [1;93m[!][0m Processing chunks: 49/103   [1;93m[!][0m Processing chunks: 50/103   [1;93m[!][0m Processing chunks: 51/103   [1;93m[!][0m Processing chunks: 52/103   [1;93m[!][0m Processing chunks: 53/103   [1;93m[!][0m Processing chunks: 54/103   [1;93m[!][0m Processing chunks: 55/103   [1;93m[!][0m Processing chunks: 56/103   [1;93m[!][0m Processing chunks: 57/103   [1;93m[!][0m Processing chunks: 58/103   [1;93m[!][0m Processing chunks: 59/103   [1;93m[!][0m Processing chunks: 60/103   [1;93m[!][0m Processing chunks: 61/103   [1;93m[!][0m Processing chunks: 62/103   [1;93m[!][0m Processing chunks: 63/103   [1;93m[!][0m Processing chunks: 64/103   [1;93m[!][0m Processing chunks: 65/103   [1;93m[!][0m Processing chunks: 66/103   [1;93m[!][0m Processing chunks: 67/103   [1;93m[!][0m Processing chunks: 68/103   [1;93m[!][0m Processing chunks: 69/103   [1;93m[!][0m Processing chunks: 70/103   [1;93m[!][0m Processing chunks: 71/103   [1;93m[!][0m Processing chunks: 72/103   [1;93m[!][0m Processing chunks: 73/103   [1;93m[!][0m Processing chunks: 74/103   [1;93m[!][0m Processing chunks: 75/103   [1;93m[!][0m Processing chunks: 76/103   [1;93m[!][0m Processing chunks: 77/103   [1;93m[!][0m Processing chunks: 78/103   [1;93m[!][0m Processing chunks: 79/103   [1;93m[!][0m Processing chunks: 80/103   [1;93m[!][0m Processing chunks: 81/103   [1;93m[!][0m Processing chunks: 82/103   [1;93m[!][0m Processing chunks: 83/103   [1;93m[!][0m Processing chunks: 84/103   [1;93m[!][0m Processing chunks: 85/103   [1;93m[!][0m Processing chunks: 86/103   [1;93m[!][0m Processing chunks: 87/103   [1;93m[!][0m Processing chunks: 88/103   [1;93m[!][0m Processing chunks: 89/103   [1;93m[!][0m Processing chunks: 90/103   [1;93m[!][0m Processing chunks: 91/103   [1;93m[!][0m Processing chunks: 92/103   [1;93m[!][0m Processing chunks: 93/103   [1;93m[!][0m Processing chunks: 94/103   [1;93m[!][0m Processing chunks: 95/103   [1;93m[!][0m Processing chunks: 96/103   [1;93m[!][0m Processing chunks: 97/103   [1;93m[!][0m Processing chunks: 98/103   [1;93m[!][0m Processing chunks: 99/103   [1;93m[!][0m Processing chunks: 100/103   [1;93m[!][0m Processing chunks: 101/103   [1;93m[!][0m Processing chunks: 102/103   [1;93m[!][0m Processing chunks: 103/103   [1;93m[!][0m No parameters were discovered.
+
+[19:26:58] arjun parameter discovery done
+[19:26:58] skip theHarvester (missing)

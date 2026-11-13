@@ -1,0 +1,25 @@
+target:    scanme.nmap.org
+run:       20260924_224532
+
+── Passive Discovery ──
+subs:      2
+wayback:   254
+
+── Active Discovery ──
+resolved:  1
+alive:     1
+ports:     7
+crawl:     5
+
+── Tool Outputs ──
+whatweb:   yes
+wafw00f:   no
+arjun:     no
+ffuf:      0
+0 results
+ferox:     0
+0 results
+nuclei:    2
+dalfox:    1
+nmap:      yes
+scrapling: yes

@@ -1,0 +1,7 @@
+[23:13:29] httpx resolved -> httpx-toolkit
+[23:13:29] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260923_231329  full=1 brute=1 threads=40
+[23:13:29] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[23:14:21] subfinder: 1 subs
+sudo: suatu terminal diperlukan untuk membaca kata sandi; gunakan opsi -S untuk membaca dari masukan standar atau konfigurasikan suatu pembantu askpass
+sudo: kata sandi diperlukan

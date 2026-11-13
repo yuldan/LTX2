@@ -1,0 +1,65 @@
+# LTX-QUASAR dork template library — extracted from BluegraveClient RE (2026-10-02)
+# Chaining techniques: Multi-Inurl Chaining, Multi-Negation Stacking (-www),
+# Negative-First Logic, Mixed Field Negation, Boolean Group Logic, HTTP Status Targeted.
+# {target} = domain. Feed to Google/Bing/DDG via curl + site: operator.
+
+# --- Injection points ---
+site:{target} inurl:id=
+site:{target} inurl:api
+site:{target} inurl:api/v1
+site:{target} inurl:api/v2
+site:{target} inurl:query=
+site:{target} inurl:input=
+site:{target} inurl:search=
+site:{target} inurl:return=
+site:*.{target} -www
+
+# --- Error oracle (SQLi fingerprints in cached pages) ---
+site:{target} "SQL syntax"
+site:{target} "Error: ORA-"
+site:{target} "Warning: mysql_"
+site:{target} "PostgreSQL query failed"
+site:{target} "Unclosed quotation mark"
+
+# --- Panels / auth ---
+site:{target} inurl:login
+site:{target} inurl:signin
+site:{target} inurl:admin
+site:{target} inurl:cpanel
+site:{target} inurl:dashboard
+site:{target} intitle:"index of"
+
+# --- CMS fingerprint ---
+site:{target} inurl:joomla
+site:{target} inurl:drupal
+site:{target} inurl:wordpress
+site:{target} inurl:laravel
+site:{target} inurl:swagger
+site:{target} inurl:graphql
+
+# --- Filetype matrix ---
+site:{target} filetype:env
+site:{target} filetype:sql
+site:{target} filetype:bak
+site:{target} filetype:cfg
+site:{target} filetype:conf
+site:{target} filetype:ini
+site:{target} filetype:log
+site:{target} filetype:csv
+site:{target} filetype:pdf
+site:{target} filetype:xls
+site:{target} filetype:xlsx
+site:{target} filetype:doc
+site:{target} filetype:php
+site:{target} filetype:asp
+site:{target} filetype:xml
+site:{target} filetype:txt
+
+# --- Backup / upload / sensitive ---
+site:{target} inurl:backup
+site:{target} inurl:upload
+site:{target} "file upload"
+site:{target} inurl:git
+site:{target} "Index of /admin"
+site:{target} intext:"password"
+site:{target} intext:"api_key"

@@ -1,0 +1,405 @@
+[cve-intel] 195 distinct CVE ids found in run output
+[cve-intel] CVE-2006-20001 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2007-2449 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2007-4556 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2008-1447 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2010-0219 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2011-1546 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2011-3600 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2012-0392 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2012-0394 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2012-1886 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2013-1965 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2013-2248 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2013-2251 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2013-5211 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2013-5704 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2013-6438 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-0098 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-0117 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-0118 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-0226 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-0231 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-3523 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-3581 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2014-8109 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-0228 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-3183 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-3185 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-5352 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-5600 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-6563 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-6564 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2015-8325 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-0736 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-10009 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-10010 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-10011 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-10012 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-10708 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-1908 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-20012 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-2161 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-3081 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2016-3088 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2016-3115 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-4437 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2016-4975 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt, tech_intel.txt
+[cve-intel] CVE-2016-5387 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-6210 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt, port_intel.txt
+[cve-intel] CVE-2016-6515 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-8612 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2016-8743 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-12611 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2017-12615 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+
+== CVE-2017-12617 — Apache Tomcat JSP Upload RCE [HIGH] ==
+  PRODUCT: Apache Tomcat
+  DESC: JSP file upload via PUT method when DefaultServlet enabled — leads to RCE on partial PUT
+  TARGETS: Tomcat, Apache Tomcat
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2017-12629 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2017-12635 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2017-15710 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-15715 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt, tech_intel.txt
+[cve-intel] CVE-2017-15906 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-3167 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-3169 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+
+== CVE-2017-5638 — Apache Struts RCE [CRITICAL] ==
+  PRODUCT: Apache Struts
+  DESC: RCE via Jakarta multipart parser — used in Equifax breach; inject OGNL via Content-Type header
+  TARGETS: Struts
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2017-7679 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-9788 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-9791 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2017-9798 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2017-9805 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-11759 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-11776 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-11784 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-1283 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-1301 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-1302 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-1303 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-1312 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-1333 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-1335 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-15473 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-15919 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-17082 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-17199 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-20685 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2018-8006 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-8024 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2018-8033 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2019-0217 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-0220 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-10092 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-10098 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-17567 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-6109 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-6110 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2019-6111 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-0618 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2020-11985 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-13938 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-14145 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-15778 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-1927 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-1934 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-35452 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2020-9951 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2021-26690 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-26691 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-33193 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-34798 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-36368 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-39275 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-40438 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-41617 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-41773 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt, tech_intel.txt
+[cve-intel] CVE-2021-42013 (no curated entry — check cve-corpus.json)
+  SEEN-IN: tech_intel.txt
+[cve-intel] CVE-2021-44224 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2021-44790 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-22719 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-22720 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-22721 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-23943 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-26377 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-28330 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-28614 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-28615 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-29404 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-30556 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-31813 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-36760 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2022-37436 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2023-25690 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2023-31122 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2023-38408 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2023-38709 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2023-44487 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+[cve-intel] CVE-2023-48795 (no curated entry — check cve-corpus.json)
+  SEEN-IN: hits.txt, nmap_vuln.txt
+[cve-intel] CVE-2023-51385 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-24795 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-3094 (no curated entry — check cve-corpus.json)
+  SEEN-IN: port_intel.txt
+
+== CVE-2024-38472 — Apache HTTP SSRF [HIGH] ==
+  PRODUCT: Apache HTTP Server
+  DESC: SSRF on Apache HTTP servers via mod_rewrite
+  TARGETS: Apache, httpd
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-38473 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-38474 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-38475 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-38476 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-38477 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-39573 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-40898 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-42516 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-43204 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-43394 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2024-47252 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-49812 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-58098 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-59775 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-61984 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-61985 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-65082 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2025-66200 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-24072 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-28780 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-29167 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-29169 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-29170 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-33006 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-33007 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-33523 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-33857 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-34032 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-34059 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-34355 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-34356 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-35385 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-35386 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-35387 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-35388 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-35414 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-42528 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-42535 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-42536 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-43951 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-44119 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-44185 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-44186 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-44631 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-59995 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-59996 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-59997 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-59998 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-59999 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-60000 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-60001 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-60002 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-73281 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-73282 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-73283 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-89281 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-89282 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+[cve-intel] CVE-2026-93546 (no curated entry — check cve-corpus.json)
+  SEEN-IN: nmap_vuln.txt
+
+[cve-intel] 3/195 enriched with curated intel

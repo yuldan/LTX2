@@ -1,0 +1,40 @@
+[tech-intel] 5 techs fingerprinted, 1 matched correlation DB (blitzstrike)
+
+== TECH apache ==
+  VULN: CVE-2021-41773 - Path traversal
+  VULN: CVE-2021-42013 - RCE
+  VULN: Apache mod_security bypass
+  VULN: Apache .htaccess bypass
+
+== VERSION-CONTEXT CVE CANDIDATES (product-level — confirm version w/ nuclei) ==
+  apache v2.4.7 -> CVE-2007-2449 [medium] Apache Tomcat 4.x-7.x - Cross-Site Scripting
+  apache v2.4.7 -> CVE-2007-4556 [medium] OpenSymphony XWork/Apache Struts2 - Remote Code Execution
+  apache v2.4.7 -> CVE-2010-0219 [critical] Apache Axis2 Default Login
+  apache v2.4.7 -> CVE-2011-3600 [high] Apache OFBiz - XML External Entity Injection
+  apache v2.4.7 -> CVE-2012-0392 [medium] Apache Struts2 S2-008 RCE
+  apache v2.4.7 -> CVE-2012-0394 [medium] Apache Struts <2.3.1.1 - Remote Code Execution
+  apache v2.4.7 -> CVE-2013-1965 [critical] Apache Struts2 S2-012 RCE
+  apache v2.4.7 -> CVE-2013-2248 [medium] Apache Struts - Multiple Open Redirection Vulnerabilities
+  apache v2.4.7 -> CVE-2013-2251 [critical] Apache Struts 2 - DefaultActionMapper Prefixes OGNL Code Execution
+  apache v2.4.7 -> CVE-2016-3081 [high] Apache S2-032 Struts - Remote Code Execution
+  apache v2.4.7 -> CVE-2016-3088 [critical] Apache ActiveMQ Fileserver - Arbitrary File Write
+  apache v2.4.7 -> CVE-2016-4437 [high] Apache Shiro 1.2.4 Cookie RememberME - Deserial Remote Code Execution Vulnerabil
+  apache v2.4.7 -> CVE-2016-4975 [medium] Apache mod_userdir CRLF injection
+  apache v2.4.7 -> CVE-2017-12611 [critical] Apache Struts2 S2-053 - Remote Code Execution
+  apache v2.4.7 -> CVE-2017-12615 [high] Apache Tomcat Servers - Remote Code Execution
+  apache v2.4.7 -> CVE-2017-12617 [high] Apache Tomcat - Remote Code Execution
+  apache v2.4.7 -> CVE-2017-12629 [critical] Apache Solr <= 7.1 - XML Entity Injection
+  apache v2.4.7 -> CVE-2017-12635 [critical] Apache CouchDB 1.7.0 / 2.x < 2.1.1 - Remote Privilege Escalation
+  apache v2.4.7 -> CVE-2017-15715 [high] Apache httpd <=2.4.29 - Arbitrary File Upload
+  apache v2.4.7 -> CVE-2017-5638 [critical] Apache Struts 2 - Remote Command Execution
+  apache v2.4.7 -> CVE-2017-9791 [critical] Apache Struts2 S2-053 - Remote Code Execution
+  apache v2.4.7 -> CVE-2017-9805 [high] Apache Struts2 S2-052 - Remote Code Execution
+  apache v2.4.7 -> CVE-2018-11759 [high] Apache Tomcat JK Connect <=1.2.44 - Manager Access
+  apache v2.4.7 -> CVE-2018-11776 [high] Apache Struts2 S2-057 - Remote Code Execution
+  apache v2.4.7 -> CVE-2018-11784 [medium] Apache Tomcat - Open Redirect
+  apache v2.4.7 -> CVE-2018-1335 [high] Apache Tika < 1.1.8 - Header Command Injection
+  apache v2.4.7 -> CVE-2018-17082 [medium] Apache2 - Transfer-Encoding Chunked XSS
+  apache v2.4.7 -> CVE-2018-8006 [medium] Apache ActiveMQ <=5.15.5 - Cross-Site Scripting
+  apache v2.4.7 -> CVE-2018-8024 [medium] Apache Spark UI - Cross-Site Scripting
+  apache v2.4.7 -> CVE-2018-8033 [high] Apache OFBiz - XML External Entity Injection
+  (117 candidates total — full list cve-corpus.json)

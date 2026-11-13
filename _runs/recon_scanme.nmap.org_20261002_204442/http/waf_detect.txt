@@ -1,0 +1,1 @@
+[waf-detect] http://scanme.nmap.org -> no WAF signals (HTTP 200)

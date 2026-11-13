@@ -1,0 +1,265 @@
+[22:04:26] httpx resolved -> httpx-toolkit
+[22:04:26] amass resolved -> /usr/lib/amass/amass
+[22:04:26] target=scanme.nmap.org  out=/home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_220426  full=0 brute=0 stealth=1 threads=40
+[22:04:26] === P1 passive subdomain enum ===
+nmap.scanme.nmap.org
+[22:04:36] subfinder: 1 subs
+ERROR: HTTP Error 404: Not Found
+[22:04:39] certspotter: 0
+[22:04:39] skip massdns (missing or no wordlist)
+[22:04:39] P1 total unique: 2
+[22:04:39] === P1.5 historical URL discovery ===
+time="2026-09-30T22:04:39+07:00" level=warning msg="error reading config: Config file /home/jelangkung/.gau.toml not found, using default config"
+[22:06:14] gau wayback urls: 253
+[22:06:14] === P1.5b subdomain permutation (dnsgen) ===
+[22:06:14] dnsgen permutations: 4001
+[22:06:15] permutations resolved: 0
+[22:06:15] === P1.7 reverse IP + ASN ===
+[22:06:17] reverse IP: 0
+0 results
+[22:06:17] ASN: error getting result
+[22:06:17] === P2 resolve + http probe ===
+[WRN] 2 domains failed to resolve (consider increasing -retry or reducing -threads)
+[22:06:18] dnsx resolved: 0
+[22:06:20] httpx alive: 0
+[22:06:20] whatweb done
+[22:06:20] wafw00f done
+[22:06:20] === P2.5 parameter discovery + OSINT ===
+[22:06:20] skip arjun (missing or no alive hosts)
+2026-09-30 22:06:43,105 - theHarvester.discovery.hudsonrocksearch - INFO - Starting Hudson Rock processing for: scanme.nmap.org
+2026-09-30 22:06:43,105 - theHarvester.discovery.hudsonrocksearch - INFO - Starting Hudson Rock search for: scanme.nmap.org
+2026-09-30 22:06:49,655 - theHarvester.discovery.hudsonrocksearch - INFO - Domain statistics: 0 total compromised, 0 employees, 0 users
+2026-09-30 22:06:50,657 - theHarvester.discovery.hudsonrocksearch - INFO - Hudson Rock search completed. Found 0 hosts, 0 IPs, 0 emails
+2026-09-30 22:06:50,657 - theHarvester.discovery.hudsonrocksearch - INFO - Hudson Rock processing completed successfully: 0 hosts, 0 IPs, 0 emails, 0 stealers
+Read proxies.yaml from /etc/theHarvester/proxies.yaml
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 4.11.1                                             *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+
+[*] Target: scanme.nmap.org 
+
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to process bevigil search for word: 'scanme.nmap.org'
+Error Message: 
+[!] Missing API key for bevigil. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for Bitbucket. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to process bufferoverun search for word: 'scanme.nmap.org'
+Error Message: 
+[!] Missing API key for bufferoverun. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to perform BuiltWith search for word: 'scanme.nmap.org'
+A Missing Key Error occurred in builtwith: 
+[!] Missing API key for BuiltWith. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Failed to process brave search for word: 'scanme.nmap.org'
+Error Message: 
+[!] Missing API key for Brave Search. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Censys API key is missing or invalid: 
+[!] Missing API key for Censys ID and/or Secret. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing key error occurred in criminalip: 
+[!] Missing API key for criminalip. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in dehashed: 
+[!] Missing API key for Dehashed. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for DNSDumpster. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in dymo: 
+[!] Missing API key for dymo. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in fullhunt: 
+[!] Missing API key for fullhunt. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Error initializing SearchGithubCode: 
+[!] Missing API key for Github. 
+A Missing Key error occurred in github-code: 
+[!] Missing API key for Github. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for HaveIBeenPwned. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter: 
+[!] Missing API key for Hunter. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter How: 
+[!] Missing API key for hunterhow. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in intelx: 
+[!] Missing API key for Intelx. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+[*] Mojeek: No API key found, using default scraping mode.
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Netlas: 
+[!] Missing API key for netlas. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Unexpected error occurred in Onyphe module: 
+[!] Missing API key for onyphe. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in PentestTools search: 
+[!] Missing API key for PentestTools. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in ProjectDiscovery: 
+[!] Missing API key for ProjectDiscovery. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in RocketReach: 
+[!] Missing API key for RocketReach. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for SecurityScorecard. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred Security Trails: 
+[!] Missing API key for Securitytrail. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in sherlockeye: 
+[!] Missing API key for sherlockeye. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Shodan search: 
+[!] Missing API key for Shodan. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in Tomba: 
+[!] Missing API key for Tomba Key and/or Secret. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in venacus search: 
+[!] Missing API key for Venacus. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in virustotal search: 
+[!] Missing API key for virustotal. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in whoisxml search: 
+[!] Missing API key for whoisxml. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+A Missing Key error occurred in zoomeye: 
+[!] Missing API key for zoomeye. 
+[*] Searching Baidu. 
+Chaos API error: get access token here https://cloud.projectdiscovery.io
+[*] Searching Chaos. 
+	Searching results.
+[*] Searching Certspotter. 
+[*] Searching Duckduckgo. 
+[*] Searching CRTsh. 
+No response from Fofa API for: scanme.nmap.org
+[*] Searching Fofa. 
+[*] Searching Hackertarget. 
+[*] Searching Hudsonrock. 
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+[*] Searching Gitlab. 
+[*] Searching Leaklookup. 
+[*] Searching Mojeek. 
+[*] Searching Leakix. 
+[*] Searching Otx. 
+[*] Searching Rapiddns. 
+[*] Searching ShodanInternetDB. 
+[*] Searching Robtex. 
+[*] Searching Subdomaincenter. 
+[*] Searching Thc. 
+No response from ThreatCrowd API for: scanme.nmap.org
+[*] Searching Threatcrowd. 
+[*] Searching Urlscan. 
+[*] Searching Subdomainfinderc99. 
+[*] Windvane API key not found. Using limited unauthenticated access.
+[*] Searching Windvane. 
+[*] Searching Yahoo. 
+[*] Searching Commoncrawl. 
+[*] Searching Waybackarchive. 
+
+[*] ASNS found: 1
+--------------------
+AS63949
+
+[*] Interesting Urls found: 4
+--------------------
+http://scanme.nmap.org/
+http://scanme.nmap.org:31337/
+http://scanme.nmap.org:9929/
+https://scanme.nmap.org/
+
+[*] No LinkedIn users found.
+
+
+
+[*] LinkedIn Links found: 0
+---------------------
+
+[*] IPs found: 4
+-------------------
+2600:3c01::f03c:91ff:fe18:bb2f
+45.33.32.156
+
+[*] No emails found.
+
+[*] No people found.
+
+[*] No hosts found.
+
+
+
+[*] Reporting started.
+[*] XML File saved.
+[*] JSON File saved.
+
+
+
+
+[*] Performing SecurityScorecard scan...
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+An exception has occurred in SecurityScorecard scanning: 
+[!] Missing API key for SecurityScorecard. 
+
+[*] Performing BuiltWith scan...
+Read api-keys.yaml from /etc/theHarvester/api-keys.yaml
+
+[!] Missing API key for BuiltWith. 
+[22:08:58] theHarvester OSINT done
+[22:09:33] sherlock: 0
+0 platforms
+[22:09:36] socialscan: 9 results
+[22:09:36] === P2.7 SSL/TLS analysis ===
+[22:09:36] skip testssl (missing or no https hosts)
+[22:09:36] skip sslyze (missing)
+[22:09:36] skip sslscan (missing)
+[22:09:36] === P3 port scan (ACTIVE) ===
+[22:09:36] === P4 crawl ===
+[22:09:36] skip hakrawler (missing)
+[22:09:36] skip gospider (missing)
+[22:09:36] === P4.5 stealth scraping ===
+[22:09:36] === P4.7 JS endpoint extraction (linkfinder) ===
+[22:09:36] skip JS endpoint extraction (no linkfinder or js-mine)
+[22:09:36] === P5.5 cloud storage discovery ===
+[22:09:36] cloud_enum done -> 0
+0 hits
+[22:09:36] s3scanner done -> 0 results
+[22:09:36] === P6 nuclei (ACTIVE) ===
+[22:09:36] nuclei-templates present (13742 yaml)
+[0:00:00] | Templates: 5689 | Hosts: 0 | RPS: 0 | Matched: 0 | Errors: 0 | Requests: 0/0 (9223372036854775808%)
+[0:00:00] | Templates: 5689 | Hosts: 0 | RPS: 0 | Matched: 0 | Errors: 0 | Requests: 0/0 (9223372036854775808%)
+[22:09:38] nuclei hits: 0
+[22:09:38] === P6.5 XSS + injection scanning ===
+[22:09:38] skip dalfox (missing or no crawl data)
+[22:09:38] skip commix (missing)
+[22:09:38] skip gh search (missing or not authed — run 'gh auth login')
+[22:09:38] === P7 secret scanning ===
+[22:09:38] === P8 LTX2 PoC index ===
+[22:09:38] index copied (123 rows)
+[22:09:38] === SUMMARY ===
+[22:09:38] done -> /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20260930_220426

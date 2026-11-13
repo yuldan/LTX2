@@ -1,0 +1,17 @@
+# Nmap 7.99 scan initiated Fri Oct  2 20:52:52 2026 as: /usr/lib/nmap/nmap --privileged -Pn -p- --min-rate 2000 -T4 -iL /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_204442/ports/ips.txt -oN /home/jelangkung/Unduhan/LTX2/_runs/recon_scanme.nmap.org_20261002_204442/ports/nmap_fullports.txt
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.36s latency).
+Not shown: 65525 closed tcp ports (reset)
+PORT      STATE    SERVICE
+21/tcp    open     ftp
+22/tcp    open     ssh
+25/tcp    filtered smtp
+80/tcp    open     http
+554/tcp   open     rtsp
+1723/tcp  open     pptp
+7547/tcp  filtered cwmp
+9929/tcp  open     nping-echo
+30005/tcp filtered unknown
+58000/tcp filtered unknown
+
+# Nmap done at Fri Oct  2 20:53:31 2026 -- 1 IP address (1 host up) scanned in 38.61 seconds

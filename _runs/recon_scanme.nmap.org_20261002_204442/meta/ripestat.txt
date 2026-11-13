@@ -1,0 +1,44 @@
+
+02142
+145 Broadway
++1-609-380-7100
++1-617-274-7134
++1-617-444-0017
++1-617-444-2535
+1999-01-21
+2015-03-20
+45.33.0.0/17
+45.33.0.0 - 45.33.127.255
+abuse@akamai.com
+abuse@linode.com
+AKAMAI
+Akamai Technologies, Inc.
+Akamai Technologies, Inc. (AKAMAI)
+ARIN
+Cambridge
+Direct Allocation
+Geofeed https://ipgeo.akamai.com/linode-geofeed.csv
+https://rdap.arin.net/registry/entity/AKAMAI
+https://rdap.arin.net/registry/entity/IPADM11-ARIN
+https://rdap.arin.net/registry/entity/LAS12-ARIN
+https://rdap.arin.net/registry/entity/LNO21-ARIN
+https://rdap.arin.net/registry/entity/NUS-ARIN
+https://rdap.arin.net/registry/entity/SJS98-ARIN
+https://rdap.arin.net/registry/ip/45.33.0.0
+IPADM11-ARIN
+ipadmin
+ip-admin@akamai.com
+LAS12-ARIN
+Linode Abuse Support
+Linode Network Operations
+LINODE-US
+LNO21-ARIN
+MA
+NET-45-33-0-0-1
+NET45 (NET-45-0-0-0-0)
+NOC United States
+NUS-ARIN
+Schecter, Steven Jay
+SJS98-ARIN
+support@linode.com
+US

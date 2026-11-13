@@ -1,0 +1,87 @@
+{
+  "url_keywords": [
+    "login",
+    "signin"
+  ],
+  "params": [
+    "username",
+    "password",
+    "email",
+    "token"
+  ]
+}
+{
+  "url_keywords": [
+    "profile",
+    "user"
+  ],
+  "params": [
+    "user_id",
+    "id",
+    "username",
+    "email",
+    "role"
+  ]
+}
+{
+  "url_keywords": [
+    "admin"
+  ],
+  "params": [
+    "id",
+    "user_id",
+    "action",
+    "page"
+  ]
+}
+{
+  "url_keywords": [
+    "search",
+    "query"
+  ],
+  "params": [
+    "q",
+    "query",
+    "search",
+    "keyword"
+  ]
+}
+{
+  "url_keywords": [
+    "api"
+  ],
+  "params": [
+    "api_key",
+    "token",
+    "id",
+    "action"
+  ]
+}
+{
+  "url_keywords": [
+    "file",
+    "download",
+    "upload"
+  ],
+  "params": [
+    "file",
+    "path",
+    "filename",
+    "name",
+    "template"
+  ]
+}
+{
+  "url_keywords": [
+    "pay",
+    "checkout",
+    "order"
+  ],
+  "params": [
+    "price",
+    "amount",
+    "quantity",
+    "coupon",
+    "discount"
+  ]
+}
